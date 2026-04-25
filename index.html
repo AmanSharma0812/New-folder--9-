@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YASH SHARMA - Video Editor & Motion Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@900,800,700,500,400&f[]=satoshi@900,700,500,400,300&display=swap" rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0a0a0a',
+                        'accent-orange': '#ff4d00',
+                        'accent-lime': '#d4ff00',
+                    },
+                    fontFamily: {
+                        heading: ['Cabinet Grotesk', 'sans-serif'],
+                        body: ['Satoshi', 'sans-serif'],
+                    },
+                    animation: {
+                        float: 'float 6s ease-in-out infinite',
+                    },
+                    borderRadius: {
+                        '4xl': '2rem',
+                        '5xl': '3rem',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-primary text-white font-body selection:bg-accent-lime selection:text-black">
+    <!-- Grain Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 w-full z-50 px-8 py-6 mix-blend-difference flex justify-between items-center text-white">
+        <a href="index.html" class="font-heading font-extrabold text-xl tracking-tight">YASH SHARMA</a>
+        <div class="hidden md:flex gap-8 uppercase tracking-widest text-sm font-bold">
+            <a href="portfolio-filter.html" class="hover:text-accent-lime transition-colors">Selected Work</a>
+            <a href="#philosophy" class="hover:text-accent-lime transition-colors">Capabilities</a>
+            <a href="#studio" class="hover:text-accent-lime transition-colors">Studio</a>
+        </div>
+        <a href="contact.html" class="bg-white text-black px-6 py-2 rounded-full font-bold uppercase tracking-wide text-sm hover:bg-accent-lime transition-colors">Let's Talk</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="min-h-screen relative flex items-center justify-center px-8 mesh-gradient pt-24 overflow-hidden">
+        <div class="max-w-7xl w-full relative z-10">
+            <p class="text-accent-orange font-bold uppercase tracking-widest mb-4">Creative Video Editor & Motion Designer</p>
+            <h1 class="font-heading text-7xl md:text-9xl font-black leading-[0.9] tracking-tighter mb-8 text-gradient">
+                Crafting <br>Visual Rhythm
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl leading-relaxed mb-12">
+                I transform raw footage into compelling narratives through precise editing, dynamic motion graphics, and visceral sound design. Elevating brands one frame at a time.
+            </p>
+            
+            <a href="#work" class="inline-flex items-center gap-4 rounded-full border border-white/20 py-3 px-8 hover:bg-white/10 transition-colors">
+                <span class="font-bold">Explore Work</span>
+                <iconify-icon icon="lucide:arrow-down" class="text-xl text-accent-lime"></iconify-icon>
+            </a>
+        </div>
+
+        <!-- Floating Blob -->
+        <div class="absolute bottom-20 right-20 w-64 h-64 bg-accent-orange/40 rounded-full blur-[80px] animate-float"></div>
+    </header>
+
+    <!-- Selected Projects Section -->
+    <section id="work" class="bg-white text-black rounded-t-[3rem] py-24 px-8 relative z-20">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
+                <h2 class="font-heading text-6xl font-black tracking-tighter">Selected Work</h2>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-4 py-2 bg-black text-white rounded-full text-sm font-bold">Commercial</span>
+                    <span class="px-4 py-2 border border-black/20 rounded-full text-sm font-bold">Music</span>
+                    <span class="px-4 py-2 border border-black/20 rounded-full text-sm font-bold">Documentary</span>
+                </div>
+            </div>
+
+            <!-- Asymmetric Grid Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                <!-- Project 1 -->
+                <a href="project-details.html?id=1" class="project-card md:col-span-7 aspect-video group">
+                    <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&q=80" alt="Urban Kinetic" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8 text-white">
+                        <span class="text-accent-lime uppercase tracking-widest text-xs font-bold mb-2">Commercial</span>
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-heading text-4xl font-bold">Urban Kinetic</h3>
+                            <div class="w-12 h-12 rounded-full bg-accent-lime text-black flex items-center justify-center">
+                                <iconify-icon icon="lucide:play" class="text-2xl"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a href="project-details.html?id=2" class="project-card md:col-span-5 aspect-[4/5] md:mt-24 group">
+                    <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80" alt="Neon Dreams" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8 text-white">
+                        <span class="text-accent-orange uppercase tracking-widest text-xs font-bold mb-2">Music Video</span>
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-heading text-3xl font-bold">Neon Dreams</h3>
+                            <div class="w-10 h-10 rounded-full bg-accent-orange text-black flex items-center justify-center">
+                                <iconify-icon icon="lucide:play" class="text-xl"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a href="project-details.html?id=3" class="project-card md:col-span-4 aspect-[4/5] group">
+                    <img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&q=80" alt="Velocity Series" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8 text-white">
+                        <span class="text-white uppercase tracking-widest text-xs font-bold mb-2">Social</span>
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-heading text-3xl font-bold">Velocity Series</h3>
+                            <div class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center">
+                                <iconify-icon icon="lucide:play" class="text-xl"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a href="project-details.html?id=4" class="project-card md:col-span-8 aspect-video md:-mt-24 group">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80" alt="Mountain Roots" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8 text-white">
+                        <span class="text-accent-lime uppercase tracking-widest text-xs font-bold mb-2">Documentary</span>
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-heading text-4xl font-bold">Mountain Roots</h3>
+                            <div class="w-12 h-12 rounded-full bg-accent-lime text-black flex items-center justify-center">
+                                <iconify-icon icon="lucide:play" class="text-2xl"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <a href="portfolio-filter.html" class="inline-block border-b-2 border-black pb-1 font-bold hover:text-accent-orange hover:border-accent-orange transition-colors">View All Archive Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="bg-primary text-white py-32 px-8">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="font-heading text-6xl font-black tracking-tighter mb-6 text-gradient">The Edit Philosophy</h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                    Editing is the invisible art. It's about finding the pulse of a story and manipulating time and space to evoke emotion. Every cut, color grade, and sound cue is a deliberate choice.
+                </p>
+                <div class="w-32 h-32 rounded-full border border-white/20 flex items-center justify-center relative">
+                    <iconify-icon icon="lucide:clapperboard" class="text-4xl text-white/50"></iconify-icon>
+                    <div class="absolute w-full h-full rounded-full border border-transparent border-t-accent-orange animate-spin" style="animation-duration: 3s;"></div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-8">
+                <div class="border-l border-white/10 pl-6">
+                    <span class="font-heading text-3xl font-black text-accent-lime block mb-2">01</span>
+                    <h3 class="font-bold text-xl mb-2">Visual Rhythm</h3>
+                    <p class="text-sm text-gray-400">Pacing that keeps viewers engaged.</p>
+                </div>
+                <div class="border-l border-white/10 pl-6">
+                    <span class="font-heading text-3xl font-black text-accent-orange block mb-2">02</span>
+                    <h3 class="font-bold text-xl mb-2">Color Science</h3>
+                    <p class="text-sm text-gray-400">Cinematic grading for mood & tone.</p>
+                </div>
+                <div class="border-l border-white/10 pl-6">
+                    <span class="font-heading text-3xl font-black text-accent-orange block mb-2">03</span>
+                    <h3 class="font-bold text-xl mb-2">Sound Design</h3>
+                    <p class="text-sm text-gray-400">Immersive audio landscapes.</p>
+                </div>
+                <div class="border-l border-white/10 pl-6">
+                    <span class="font-heading text-3xl font-black text-accent-lime block mb-2">04</span>
+                    <h3 class="font-bold text-xl mb-2">Motion GFX</h3>
+                    <p class="text-sm text-gray-400">Dynamic visual enhancements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-accent-orange text-black py-32 px-8 relative overflow-hidden rounded-[3rem] mx-4 mb-4">
+        <iconify-icon icon="lucide:scissors" class="absolute -right-20 -bottom-20 text-[30rem] opacity-10 -rotate-12 pointer-events-none"></iconify-icon>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h2 class="font-heading text-6xl md:text-8xl font-black tracking-tighter mb-6">Ready to make the cut?</h2>
+            <p class="text-xl mb-12 font-bold opacity-80">Let's collaborate and bring your vision to life.</p>
+            <a href="contact.html" class="inline-block bg-black text-white px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-colors shadow-2xl hover:scale-105 duration-300">
+                Start a Project
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 pt-16 pb-8 px-8 lg:px-24">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+            <div>
+                <a href="#" class="font-heading font-extrabold text-2xl tracking-tight block mb-2">YASH SHARMA</a>
+                <p class="text-gray-400 text-sm flex items-center gap-2">
+                    <iconify-icon icon="lucide:map-pin"></iconify-icon> Indore, India
+                </p>
+            </div>
+            <div>
+                <h4 class="uppercase tracking-widest text-xs text-gray-500 mb-4 font-bold">Contact</h4>
+                <p class="mb-2"><a href="mailto:flickermediaproduction@gmail.com" class="hover:text-accent-lime transition-colors">flickermediaproduction@gmail.com</a></p>
+                <p><a href="tel:+917354355632" class="hover:text-accent-orange transition-colors">+91 7354355632</a></p>
+            </div>
+            <div>
+                <h4 class="uppercase tracking-widest text-xs text-gray-500 mb-4 font-bold">Socials</h4>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="hover:text-accent-lime transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-accent-lime transition-colors">Behance</a>
+                    <a href="#" class="hover:text-accent-lime transition-colors">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto text-center md:text-left text-xs text-gray-600 uppercase tracking-widest border-t border-white/5 pt-8">
+            &copy; 2024 YASH SHARMA &mdash; ALL RIGHTS RESERVED
+        </div>
+    </footer>
+</body>
+</html>

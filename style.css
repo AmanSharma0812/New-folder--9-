@@ -1,0 +1,131 @@
+/* Base styles and variables */
+:root {
+  --primary: #0a0a0a;
+  --accent-orange: #ff4d00;
+  --accent-lime: #d4ff00;
+}
+
+body {
+  background-color: var(--primary);
+  color: white;
+  font-family: 'Satoshi', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Grain Overlay */
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Mesh Gradient */
+.mesh-gradient {
+  background: radial-gradient(at 0% 0%, rgba(255, 77, 0, 0.15) 0px, transparent 50%),
+              radial-gradient(at 100% 100%, rgba(212, 255, 0, 0.1) 0px, transparent 50%);
+  background-color: var(--primary);
+}
+
+.mesh-gradient-top {
+    background: radial-gradient(at 50% 0%, rgba(212, 255, 0, 0.15) 0px, transparent 50%);
+    background-color: var(--primary);
+}
+
+/* Float Animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Text Gradients */
+.text-gradient {
+  background: linear-gradient(to right, var(--accent-orange), var(--accent-lime));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Project Cards Hover */
+.project-card {
+    overflow: hidden;
+    position: relative;
+    border-radius: 24px;
+}
+.project-card img {
+  filter: grayscale(100%);
+  transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-card:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.02);
+}
+
+.project-card .overlay {
+  opacity: 0;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateY(10px);
+}
+
+.project-card:hover .overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Form Styling */
+.form-input {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  width: 100%;
+  padding: 0.5rem 0;
+  font-size: 1.125rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--accent-lime);
+}
+
+.form-input:focus + label,
+.form-input:not(:placeholder-shown) + label {
+    color: var(--accent-lime);
+}
+
+select.form-input {
+  appearance: none;
+  cursor: pointer;
+}
+select.form-input option {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+/* Hide scrollbar for grid if needed */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--primary);
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-orange);
+}

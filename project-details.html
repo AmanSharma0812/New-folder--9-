@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details | YASH SHARMA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@900,800,700,500,400&f[]=satoshi@900,700,500,400,300&display=swap" rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0a0a0a',
+                        'accent-orange': '#ff4d00',
+                        'accent-lime': '#d4ff00',
+                    },
+                    fontFamily: {
+                        heading: ['Cabinet Grotesk', 'sans-serif'],
+                        body: ['Satoshi', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        '4xl': '2rem',
+                        '5xl': '3rem',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-primary text-white font-body selection:bg-accent-lime selection:text-black">
+    <!-- Grain Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 w-full z-50 px-8 py-6 mix-blend-difference flex justify-between items-center text-white">
+        <a href="index.html" class="font-heading font-extrabold text-xl tracking-tight">YASH SHARMA</a>
+        <div class="hidden md:flex gap-8 uppercase tracking-widest text-sm font-bold">
+            <a href="portfolio-filter.html" class="text-accent-lime transition-colors">Selected Work</a>
+            <a href="index.html#philosophy" class="hover:text-accent-lime transition-colors">Capabilities</a>
+            <a href="index.html#studio" class="hover:text-accent-lime transition-colors">Studio</a>
+        </div>
+        <a href="contact.html" class="bg-white text-black px-6 py-2 rounded-full font-bold uppercase tracking-wide text-sm hover:bg-accent-lime transition-colors">Let's Talk</a>
+    </nav>
+
+    <main class="pt-32 px-8 max-w-7xl mx-auto">
+        <!-- Project Header -->
+        <header class="mb-12">
+            <span class="text-accent-orange uppercase tracking-widest text-sm font-bold mb-4 block">Commercial &bull; 2024</span>
+            <h1 class="font-heading text-6xl md:text-8xl font-black tracking-tighter mb-4 text-gradient">Urban Kinetic</h1>
+            <p class="text-xl text-gray-400">Aether Sportswear</p>
+        </header>
+
+        <!-- Video Player -->
+        <div class="relative w-full aspect-video bg-black rounded-3xl overflow-hidden mb-16 group">
+            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&q=80" alt="Video Cover" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity duration-500">
+            <div class="absolute inset-0 flex items-center justify-center">
+                <button class="w-20 h-20 bg-accent-lime rounded-full flex items-center justify-center text-black shadow-[0_0_30px_rgba(212,255,0,0.3)] hover:scale-110 transition-transform">
+                    <iconify-icon icon="lucide:play" class="text-4xl translate-x-1"></iconify-icon>
+                </button>
+            </div>
+            <div class="absolute bottom-6 left-6 px-3 py-1 bg-black/50 backdrop-blur text-xs font-mono rounded border border-white/10 uppercase">
+                4K RAW &bull; 60 FPS
+            </div>
+            <div class="absolute bottom-6 right-6 font-mono text-sm tracking-widest bg-black/50 backdrop-blur px-3 py-1 rounded">
+                0:00 / 1:45
+            </div>
+        </div>
+
+        <!-- Project Content Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-24">
+            <!-- LEFT (Narrative, Stats, Testimonial) -->
+            <div class="md:col-span-8 space-y-16">
+                <!-- The Narrative -->
+                <section>
+                    <h2 class="font-heading text-3xl font-bold mb-6">The Narrative</h2>
+                    <div class="space-y-4 text-lg text-gray-300 leading-relaxed">
+                        <p>
+                            For Aether Sportswear's new global campaign, the objective was to capture the relentless energy of street runners in Tokyo. The edit needed to reflect the kinetic pulse of the city itself—fast, unpredictable, yet highly rhythmic.
+                        </p>
+                        <p>
+                            I utilized aggressive cut-on-action techniques paired with a hyper-stylized color grade to contrast the neon environments against the dark asphalt. Sound design played a crucial role, weaving heavy breathing and sneaker squeaks with an electronic underscore.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Project Stats -->
+                <section class="grid grid-cols-2 md:grid-cols-4 gap-8 py-8 border-y border-white/10">
+                    <div>
+                        <span class="block uppercase tracking-widest text-xs text-gray-500 mb-2 font-bold">Role</span>
+                        <span class="font-bold">Lead Editor</span>
+                    </div>
+                    <div>
+                        <span class="block uppercase tracking-widest text-xs text-gray-500 mb-2 font-bold">Duration</span>
+                        <span class="font-bold">01:45 Min</span>
+                    </div>
+                    <div>
+                        <span class="block uppercase tracking-widest text-xs text-gray-500 mb-2 font-bold">Location</span>
+                        <span class="font-bold">Tokyo, JP</span>
+                    </div>
+                    <div>
+                        <span class="block uppercase tracking-widest text-xs text-gray-500 mb-2 font-bold">Delivery</span>
+                        <span class="font-bold">Broadcast & Social</span>
+                    </div>
+                </section>
+
+                <!-- Testimonial -->
+                <section class="bg-accent-orange text-black p-10 rounded-3xl relative">
+                    <iconify-icon icon="lucide:quote" class="absolute top-8 right-8 text-6xl opacity-10"></iconify-icon>
+                    <p class="font-heading text-2xl md:text-3xl font-bold mb-8 leading-tight">
+                        "Yash brought an energy to this edit that we didn't even know was possible. His sense of pacing elevated the footage entirely."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center font-bold font-heading">MC</div>
+                        <div>
+                            <div class="font-bold uppercase tracking-widest text-sm">Marcus Chen</div>
+                            <div class="text-sm opacity-80 font-medium">Creative Director, Aether</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- RIGHT (Specs, Toolkit) -->
+            <div class="md:col-span-4 space-y-12">
+                <!-- Technical Specs Box -->
+                <div class="border border-white/10 p-8 rounded-3xl bg-white/[0.02]">
+                    <h3 class="font-heading text-2xl font-bold mb-6">Technical Specs</h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex justify-between border-b border-white/5 pb-2">
+                            <span class="text-gray-500 uppercase tracking-widest text-xs">Resolution</span>
+                            <span class="font-mono">4096 x 2160</span>
+                        </li>
+                        <li class="flex justify-between border-b border-white/5 pb-2">
+                            <span class="text-gray-500 uppercase tracking-widest text-xs">Frame Rate</span>
+                            <span class="font-mono">23.976 fps</span>
+                        </li>
+                        <li class="flex justify-between border-b border-white/5 pb-2">
+                            <span class="text-gray-500 uppercase tracking-widest text-xs">Format</span>
+                            <span class="font-mono">Apple ProRes 4444</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="text-gray-500 uppercase tracking-widest text-xs">Color Space</span>
+                            <span class="font-mono">Rec.709 / Log-C</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- The Toolkit -->
+                <div>
+                    <h3 class="font-heading text-2xl font-bold mb-6">The Toolkit</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-[#1a1a1a] p-6 rounded-2xl flex flex-col items-center justify-center text-center gap-3 border border-white/5 hover:border-[#9999ff] transition-colors">
+                            <iconify-icon icon="simple-icons:adobe" class="text-3xl text-[#9999ff]"></iconify-icon>
+                            <span class="text-xs font-bold uppercase tracking-widest">Premiere Pro</span>
+                        </div>
+                        <div class="bg-[#1a1a1a] p-6 rounded-2xl flex flex-col items-center justify-center text-center gap-3 border border-white/5 hover:border-accent-orange transition-colors">
+                            <iconify-icon icon="simple-icons:davinciresolve" class="text-3xl text-accent-orange"></iconify-icon>
+                            <span class="text-xs font-bold uppercase tracking-widest">Resolve Studio</span>
+                        </div>
+                        <div class="bg-[#1a1a1a] p-6 rounded-2xl flex flex-col items-center justify-center text-center gap-3 border border-white/5 hover:border-[#ff99ff] transition-colors">
+                            <iconify-icon icon="simple-icons:adobeaftereffects" class="text-3xl text-[#ff99ff]"></iconify-icon>
+                            <span class="text-xs font-bold uppercase tracking-widest">After Effects</span>
+                        </div>
+                        <div class="bg-[#1a1a1a] p-6 rounded-2xl flex flex-col items-center justify-center text-center gap-3 border border-white/5 hover:border-accent-lime transition-colors">
+                            <iconify-icon icon="lucide:waves" class="text-3xl text-accent-lime"></iconify-icon>
+                            <span class="text-xs font-bold uppercase tracking-widest">Izotope RX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Related Projects Section -->
+    <section class="bg-white text-black py-24 px-8 rounded-t-[3rem] mt-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <h2 class="font-heading text-5xl font-black tracking-tighter">Related Projects</h2>
+                <a href="portfolio-filter.html" class="border-b-2 border-black pb-1 font-bold hover:text-accent-orange hover:border-accent-orange transition-colors hidden md:inline-block">View All Work</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Related 1 -->
+                <a href="project-details.html?id=2" class="project-card aspect-video group">
+                    <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80" alt="Neon Dreams" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8 text-white">
+                        <span class="text-accent-orange uppercase tracking-widest text-xs font-bold mb-2">Music Video</span>
+                        <h3 class="font-heading text-3xl font-bold">Neon Dreams</h3>
+                    </div>
+                </a>
+                
+                <!-- Related 2 -->
+                <a href="project-details.html?id=3" class="project-card aspect-video group">
+                    <img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&q=80" alt="Velocity Series" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8 text-white">
+                        <span class="text-white uppercase tracking-widest text-xs font-bold mb-2">Social</span>
+                        <h3 class="font-heading text-3xl font-bold">Velocity Series</h3>
+                    </div>
+                </a>
+            </div>
+            
+            <a href="portfolio-filter.html" class="block text-center mt-12 border-b-2 border-black pb-1 font-bold hover:text-accent-orange transition-colors md:hidden w-max mx-auto">View All Work</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 pt-16 pb-8 px-8 lg:px-24 bg-primary text-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+            <div>
+                <a href="index.html" class="font-heading font-extrabold text-2xl tracking-tight block mb-2">YASH SHARMA</a>
+                <p class="text-gray-400 text-sm flex items-center gap-2">
+                    <iconify-icon icon="lucide:map-pin"></iconify-icon> Indore, India
+                </p>
+            </div>
+            <div>
+                <h4 class="uppercase tracking-widest text-xs text-gray-500 mb-4 font-bold">Contact</h4>
+                <p class="mb-2"><a href="mailto:flickermediaproduction@gmail.com" class="hover:text-accent-lime transition-colors">flickermediaproduction@gmail.com</a></p>
+                <p><a href="tel:+917354355632" class="hover:text-accent-orange transition-colors">+91 7354355632</a></p>
+            </div>
+            <div>
+                <h4 class="uppercase tracking-widest text-xs text-gray-500 mb-4 font-bold">Socials</h4>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="hover:text-accent-lime transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-accent-lime transition-colors">Behance</a>
+                    <a href="#" class="hover:text-accent-lime transition-colors">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto text-center md:text-left text-xs text-gray-600 uppercase tracking-widest border-t border-white/5 pt-8">
+            &copy; 2024 YASH SHARMA &mdash; ALL RIGHTS RESERVED
+        </div>
+    </footer>
+</body>
+</html>
